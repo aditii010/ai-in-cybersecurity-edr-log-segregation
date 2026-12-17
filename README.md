@@ -159,3 +159,8 @@ This project is for educational and research purposes only. The dataset is assum
 Built with a focus on practical security ML, SOC realities, and explainable decision-support systems.
 
 Feel free to explore the notebook and experiment with the pipeline.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
