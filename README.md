@@ -163,4 +163,4 @@ Feel free to explore the notebook and experiment with the pipeline.
 
 ---
 
-More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
+More of my AI and GPU systems work: [github.com/aditii010](https://github.com/aditii010)
